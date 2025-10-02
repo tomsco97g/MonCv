@@ -212,7 +212,25 @@ section li {
   margin-top: 10px;
   font-size: 14px;
   color: #fff;
+
 }
+
+.skills ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.skills li {
+  margin: 8px 0;
+  font-size: 16px;
+}
+
+.skills .rating {
+  margin-left: 8px;
+  color: #17abb3; /* couleur des étoiles */
+  font-size: 16px;
+}
+
 
 /* --- Responsive (mobile) --- */
 @media (max-width: 900px) {
