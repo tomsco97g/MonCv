@@ -1,44 +1,78 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>CV – Thomas Fifre</title>
-    <link rel="stylesheet" href="assets/style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CV – Fifre Thomas</title>
+  <meta name="description" content="CV en ligne de Thomas Fifre, développeur web.">
+
+  <!-- Polices -->
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&display=swap" rel="stylesheet">
+  
+  <!-- CSS -->
+  <link rel="stylesheet" href="assets/style.css">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="libs/favicon.png">
 </head>
-
 <body>
+  <div class="cv-container">
 
-    <div class="cv-container">
-    <header>
-         <h1>Thomas Fifre</h1>
-      <h2>Développeur Web</h2>
-      <nav aria-label="Réseaux sociaux">
+    <!-- Colonne gauche -->
+    <aside class="sidebar">
+      <a href="libs/photo-profil.png" target="_blank">
+        <img src="libs/photo-profil.png" alt="Photo de profil" class="photo">
+      </a>
+
+      <section class="contact">
+        <h2>Contact</h2>
         <ul>
-            <li>
-
-            </li>
-            <li>
-
-            </li>
-            <li>
-
-            </li>
+          <li><img src="libs/enveloppe.png" alt="Email"> 
+            <a href="mailto:t.fifre@mail.com">t.fifre@gmail.com</a>
+          </li>
+          <li><img src="libs/appel-telephonique.png" alt="Téléphone"> 
+            <a href="tel:+33612345678">06 12 34 56 78</a>
+          </li>
+          <li><img src="libs/maison.png" alt="Adresse"> 
+            <a href="https://maps.google.com" target="_blank" rel="noopener noreferrer">Paris, France</a>
+          </li>
         </ul>
-        </nav>
-     </header>
+      </section>
 
-    <main>
-        <section aria-labelledby="profil">
-        <h2 id="profil">Profil</h2>
+      <section class="reseaux">
+        <h2>Réseaux</h2>
+        <ul>
+          <li><a href="https://github.com" target="_blank"><img src="libs/github.png" alt="GitHub"></a></li>
+          <li><a href="https://linkedin.com" target="_blank"><img src="libs/linkedin-square.png" alt="LinkedIn"></a></li>
+          <li><a href="https://instagram.com" target="_blank"><img src="libs/instagram-circle.png" alt="Instagram"></a></li>
+        </ul>
+      </section>
+
+      <section class="loisirs">
+        <h2>Loisirs</h2>
+        <ul>
+          <li><img src="libs/auto.png" alt="Automobile"></li>
+        </ul>
+      </section>
+    </aside>
+
+    <!-- Colonne droite -->
+    <main class="content">
+      <header>
+        <h1>Thomas Fifre</h1>
+        <h2>Développeur Web</h2>
+      </header>
+
+      <section>
+        <h2>Profil</h2>
         <p>
           Développeur passionné par la GreenTech. Expériences en HTML, CSS, GitHub,
           avec une volonté de créer des solutions durables et innovantes.
         </p>
       </section>
 
-      <section aria-labelledby="competences">
-        <h2 id="competences">Compétences</h2>
+      <section>
+        <h2>Compétences</h2>
         <ul>
           <li>HTML5 / CSS3 / GitHub</li>
           <li>JavaScript / React</li>
@@ -46,32 +80,26 @@
         </ul>
       </section>
 
-      <section aria-labelledby="formations">
-        <h2 id="formations">Formations</h2>
+      <section>
+        <h2>Formations</h2>
         <article>
           <h3>Licence Informatique</h3>
           <p>Université X – 2022</p>
         </article>
       </section>
 
-      <section aria-labelledby="experiences">
-        <h2 id="experiences">Expériences</h2>
+      <section>
+        <h2>Expériences</h2>
         <article>
           <h3>Stage Développeur Front-end</h3>
           <p>Startup GreenTech – 2023</p>
         </article>
       </section>
-    </main>
-    
-    <footer>
-        
+
+      <footer>
         <p>Dernière mise à jour : <time datetime="2025-09-01">Septembre 2025</time></p>
-      <p>
-        
-      </p>
-
-    </footer>
-    </div>
+      </footer>
+    </main>
+  </div>
 </body>
-
 </html>
