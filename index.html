@@ -9,7 +9,7 @@
   <!-- Polices -->
   <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&display=swap" rel="stylesheet">
   
-  <!-- CSS -->
+  <!-- Feuille de style -->
   <link rel="stylesheet" href="assets/style.css">
 
   <!-- Favicon -->
@@ -22,19 +22,21 @@
     <!-- Colonne gauche -->
     <aside class="sidebar">
       <div class="photo">
-        <a href="img/photo.jpg" target="_blank">
-          <img src="img/photo.jpg" alt="Photo de profil">
+        <a href="libs/photo-profil.png" target="_blank">
+          <img src="libs/photo-profil.png" alt="Photo de profil de Thomas Fifre">
         </a>
       </div>
+
       <section class="skills">
         <h2>Compétences</h2>
         <ul>
-          <li>HTML <span>★★★★★</span></li>
-          <li>CSS <span>★★★★☆</span></li>
-          <li>Javascript <span>★★★☆☆</span></li>
-          <li>PHP <span>★★☆☆☆</span></li>
+          <li>HTML <span aria-label="5 sur 5">★★★★★</span></li>
+          <li>CSS <span aria-label="4 sur 5">★★★★☆</span></li>
+          <li>JavaScript <span aria-label="3 sur 5">★★★☆☆</span></li>
+          <li>PHP <span aria-label="2 sur 5">★★☆☆☆</span></li>
         </ul>
       </section>
+
       <section class="languages">
         <h2>Langues</h2>
         <ul>
@@ -43,6 +45,7 @@
           <li>Allemand – Notions</li>
         </ul>
       </section>
+
       <section class="qualities">
         <h2>Qualités</h2>
         <ul>
@@ -52,6 +55,7 @@
           <li>Créativité</li>
         </ul>
       </section>
+
       <section class="interests">
         <h2>Centres d'intérêt</h2>
         <ul>
@@ -65,21 +69,28 @@
     <!-- Colonne droite -->
     <main class="content">
       <header class="header">
-        <h1>Prénom Nom</h1>
+        <h1>Thomas Fifre</h1>
         <h2>Développeur Web et Web Mobile</h2>
         <div class="contact">
-          <a href="mailto:email@exemple.com">Mail</a> | 
-          <a href="tel:+33000000000">Téléphone</a> | 
-          <a href="https://maps.google.com" target="_blank">Adresse</a> | 
-          Permis B
+          <a href="mailto:email@exemple.com" aria-label="Envoyer un mail">
+            <img src="libs/envelope.png" alt="Icône mail"> Mail
+          </a> | 
+          <a href="tel:+33000000000" aria-label="Appeler le numéro de téléphone">
+            <img src="libs/appel-telephonique.png" alt="Icône téléphone"> Téléphone
+          </a> | 
+          <a href="https://maps.google.com" target="_blank" rel="noopener noreferrer" aria-label="Voir l'adresse sur Google Maps">
+            <img src="libs/auto.png" alt="Icône adresse"> Adresse
+          </a> | 
+          <span><img src="libs/auto.png" alt="Icône permis B"> Permis B</span>
         </div>
       </header>
 
       <section class="profile">
         <h2>Profil</h2>
         <p>
-          &nbsp;&nbsp;&nbsp;&nbsp;Lorem ipsum dolor sit amet consectetur adipisicing elit. Sed dolorum
-          repudiandae pariatur, voluptatem quidem cum quam aut voluptatum. Cum magni dolores eius tenetur!
+          &nbsp;&nbsp;&nbsp;&nbsp;Développeur passionné, motivé et orienté solutions, avec une forte appétence pour le web moderne
+          et les technologies front-end et back-end. Habitué à travailler en équipe, j’aime relever les défis techniques
+          tout en assurant la qualité et l’accessibilité des projets.
         </p>
       </section>
 
@@ -123,17 +134,23 @@
         </div>
         <div class="item">
           <h3>Préparateur de commandes</h3>
-          <p>Le ship Français – Janvier 2000 - Septembre 2000</p>
+          <p>Le Ship Français – Janvier 2000 - Septembre 2000</p>
         </div>
       </section>
 
       <footer class="footer">
         <div class="socials">
-          <a href="#"><img src="img/linkedin.png" alt="LinkedIn"></a>
-          <a href="#"><img src="img/github.png" alt="GitHub"></a>
-          <a href="#"><img src="img/twitter.png" alt="Twitter"></a>
+          <a href="#" aria-label="Lien LinkedIn">
+            <img src="libs/linkedin-square.png" alt="Icône LinkedIn">
+          </a>
+          <a href="#" aria-label="Lien GitHub">
+            <img src="libs/github.png" alt="Icône GitHub">
+          </a>
+          <a href="#" aria-label="Lien Twitter">
+            <img src="libs/instagram-circle.png" alt="Icône Instagram">
+          </a>
         </div>
-        <p>Mis à jour le : JJ/MM/AAAA</p>
+        <p>Mis à jour le : 02/10/2025</p>
       </footer>
     </main>
   </div>
