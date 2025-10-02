@@ -15,110 +15,127 @@
   <!-- Favicon -->
   <link rel="icon" type="image/png" href="libs/favicon.png">
 </head>
+
 <body>
-  <!-- Bande bleue haut -->
-  <div class="band-top"></div>
-
-  <!-- Conteneur principal -->
-  <div class="cv-container">
-
+  <div class="container">
+    
     <!-- Colonne gauche -->
     <aside class="sidebar">
-      <a href="libs/photo-profil.png" target="_blank" rel="noopener noreferrer">
-        <img src="libs/photo-profil.png" alt="Photo de profil" class="photo">
-      </a>
-
-      <section class="contact">
-        <h2>Contact</h2>
+      <div class="photo">
+        <a href="img/photo.jpg" target="_blank">
+          <img src="img/photo.jpg" alt="Photo de profil">
+        </a>
+      </div>
+      <section class="skills">
+        <h2>Compétences</h2>
         <ul>
-          <li><img src="libs/enveloppe.png" alt=""> 
-            <a href="mailto:t.fifre@gmail.com">t.fifre@gmail.com</a>
-          </li>
-          <li><img src="libs/appel-telephonique.png" alt=""> 
-            <a href="tel:+33612345678">06 12 34 56 78</a>
-          </li>
-          <li><img src="libs/maison.png" alt=""> 
-            <a href="https://maps.google.com" target="_blank" rel="noopener noreferrer">Paris, France</a>
-          </li>
+          <li>HTML <span>★★★★★</span></li>
+          <li>CSS <span>★★★★☆</span></li>
+          <li>Javascript <span>★★★☆☆</span></li>
+          <li>PHP <span>★★☆☆☆</span></li>
         </ul>
       </section>
-
-      <section class="reseaux">
-        <h2>Réseaux</h2>
+      <section class="languages">
+        <h2>Langues</h2>
         <ul>
-          <li>
-            <a href="https://github.com" target="_blank" rel="noopener noreferrer">
-              <img src="libs/github.png" alt="GitHub">
-            </a>
-          </li>
-          <li>
-            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">
-              <img src="libs/linkedin-square.png" alt="LinkedIn">
-            </a>
-          </li>
-          <li>
-            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer">
-              <img src="libs/instagram-circle.png" alt="Instagram">
-            </a>
-          </li>
+          <li>Français – Langue maternelle</li>
+          <li>Anglais – Professionnel</li>
+          <li>Allemand – Notions</li>
         </ul>
       </section>
-
-      <section class="loisirs">
-        <h2>Loisirs</h2>
+      <section class="qualities">
+        <h2>Qualités</h2>
         <ul>
-          <li><img src="libs/auto.png" alt=""></li>
+          <li>Esprit d'équipe</li>
+          <li>Autonomie</li>
+          <li>Organisation</li>
+          <li>Créativité</li>
+        </ul>
+      </section>
+      <section class="interests">
+        <h2>Centres d'intérêt</h2>
+        <ul>
+          <li>Yoga</li>
+          <li>Tennis</li>
+          <li>Écologie</li>
         </ul>
       </section>
     </aside>
 
     <!-- Colonne droite -->
     <main class="content">
-      <header>
-        <h1>Thomas Fifre</h1>
-        <p class="subtitle">Développeur Web</p>
+      <header class="header">
+        <h1>Prénom Nom</h1>
+        <h2>Développeur Web et Web Mobile</h2>
+        <div class="contact">
+          <a href="mailto:email@exemple.com">Mail</a> | 
+          <a href="tel:+33000000000">Téléphone</a> | 
+          <a href="https://maps.google.com" target="_blank">Adresse</a> | 
+          Permis B
+        </div>
       </header>
 
-      <section>
+      <section class="profile">
         <h2>Profil</h2>
         <p>
-          Développeur passionné par la GreenTech. Expériences en HTML, CSS, GitHub,
-          avec une volonté de créer des solutions durables et innovantes.
+          &nbsp;&nbsp;&nbsp;&nbsp;Lorem ipsum dolor sit amet consectetur adipisicing elit. Sed dolorum
+          repudiandae pariatur, voluptatem quidem cum quam aut voluptatum. Cum magni dolores eius tenetur!
         </p>
       </section>
 
-      <section>
-        <h2>Compétences</h2>
-        <ul>
-          <li>HTML5 / CSS3 / GitHub</li>
-          <li>JavaScript / React</li>
-          <li>Responsive Design &amp; Accessibilité</li>
-        </ul>
-      </section>
-
-      <section>
+      <section class="formation">
         <h2>Formations</h2>
-        <article>
-          <h3>Licence Informatique</h3>
-          <p>Université X – 2022</p>
-        </article>
+        <div class="item">
+          <h3>Titre Professionnel DWWM</h3>
+          <p>Centre Européen de Formation – 2023/2024</p>
+        </div>
+        <div class="item">
+          <h3>Remise à Niveau – Métiers du numérique</h3>
+          <p>Juin 2023 - Septembre 2023</p>
+        </div>
+        <div class="item">
+          <h3>Baccalauréat</h3>
+          <p>Lycée de la ville – 1983</p>
+        </div>
       </section>
 
-      <section>
-        <h2>Expériences</h2>
-        <article>
-          <h3>Stage Développeur Front-end</h3>
-          <p>Startup GreenTech – 2023</p>
-        </article>
+      <section class="stages">
+        <h2>Stages</h2>
+        <div class="item">
+          <h3>Gestionnaire de paye</h3>
+          <p>Société Truc &amp; Machin – Mars 2022 - Avril 2022</p>
+        </div>
+        <div class="item">
+          <h3>Agent d'accueil</h3>
+          <p>Mairie de la ville – Janvier 2021 - Février 2021</p>
+        </div>
       </section>
 
-      <footer>
-        <p>Dernière mise à jour : <time datetime="2025-09-01">Septembre 2025</time></p>
+      <section class="experience">
+        <h2>Expérience professionnelle</h2>
+        <div class="item">
+          <h3>Agent d'accueil</h3>
+          <p>Mairie de la ville – Mars 2021 - Juillet 2021</p>
+        </div>
+        <div class="item">
+          <h3>Chauffeur - Livreur</h3>
+          <p>Transport Nénés &amp; Fils – Septembre 2021 - Décembre 2021</p>
+        </div>
+        <div class="item">
+          <h3>Préparateur de commandes</h3>
+          <p>Le ship Français – Janvier 2000 - Septembre 2000</p>
+        </div>
+      </section>
+
+      <footer class="footer">
+        <div class="socials">
+          <a href="#"><img src="img/linkedin.png" alt="LinkedIn"></a>
+          <a href="#"><img src="img/github.png" alt="GitHub"></a>
+          <a href="#"><img src="img/twitter.png" alt="Twitter"></a>
+        </div>
+        <p>Mis à jour le : JJ/MM/AAAA</p>
       </footer>
     </main>
   </div>
-
-  <!-- Bande bleue bas -->
-  <div class="band-bottom"></div>
 </body>
 </html>
